@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Miso the Cat: Games for Kids</title>
+  <meta name="description" content="14 cozy cat games for kids. No ads, plays offline, one optional one-time unlock. For iPhone, iPad and Android.">
+  <link rel="canonical" href="https://atelabro.github.io/miso/">
+  <meta property="og:title" content="Miso the Cat: Games for Kids">
+  <meta property="og:description" content="14 cozy cat games for kids. No ads, plays offline, one optional one-time unlock.">
+  <meta property="og:image" content="https://atelabro.github.io/assets/miso-banner.jpg">
+  <link rel="icon" href="../assets/miso.png">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: ui-rounded, "SF Pro Rounded", "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
+      background: linear-gradient(180deg, #f7a054 0%, #fce4c4 55%, #fff6ea 100%);
+      color: #4a2a16;
+      min-height: 100vh;
+    }
+    main { max-width: 920px; margin: 0 auto; padding: 40px 20px 56px; text-align: center; }
+    .icon { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 10px 30px rgba(74, 42, 22, 0.3); }
+    h1 { font-size: clamp(2rem, 6vw, 3rem); margin: 18px 0 8px; }
+    .lead { font-size: 1.15rem; max-width: 560px; margin: 0 auto 26px; }
+    .badges { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-bottom: 30px; }
+    .badges a {
+      display: flex; flex-direction: column; justify-content: center; min-width: 160px;
+      padding: 11px 22px; border-radius: 14px; background: #4a2a16; color: #fff3e0;
+      text-decoration: none; text-align: left;
+    }
+    .badges small { font-size: 0.75rem; opacity: 0.9; }
+    .badges strong { font-size: 1.25rem; }
+    .facts { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-bottom: 34px; list-style: none; }
+    .facts li { background: #fff3e0; border: 2px solid #4a2a16; border-radius: 999px; padding: 6px 14px; font-weight: 700; }
+    .shots { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-bottom: 30px; }
+    .shots img { width: 100%; border-radius: 18px; border: 4px solid #4a2a16; box-shadow: 0 10px 30px rgba(74, 42, 22, 0.25); }
+    .note { max-width: 600px; margin: 0 auto; line-height: 1.55; }
+    footer { margin-top: 30px; font-size: 0.9rem; }
+    footer a { color: #4a2a16; }
+    @media (max-width: 640px) { .shots { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  </style>
+</head>
+<body>
+  <main>
+    <img class="icon" src="../assets/miso.png" alt="Miso the Cat app icon">
+    <h1>Miso the Cat</h1>
+    <p class="lead">14 cozy mini games for kids, starring one curious tabby cat. Small paws, big adventure!</p>
+
+    <div class="badges">
+      <a id="ios" href="https://apps.apple.com/app/id6818754894"><small>Download on the</small><strong>App Store</strong></a>
+      <a id="android" href="https://play.google.com/store/apps/details?id=com.alab.misosworld"><small>Get it on</small><strong>Google Play</strong></a>
+    </div>
+
+    <ul class="facts">
+      <li>No ads</li>
+      <li>Plays offline</li>
+      <li>No subscriptions</li>
+      <li>Made for kids</li>
+    </ul>
+
+    <div class="shots">
+      <img src="../assets/miso-shot-box-party.jpg" alt="Box Party: build a box castle">
+      <img src="../assets/miso-shot-yarn-ride.jpg" alt="Yarn Ride: balance on a ball of yarn">
+      <img src="../assets/miso-shot-missing-treat.jpg" alt="Missing Treat: find the hidden fish">
+      <img src="../assets/miso-shot-tidy-toys.jpg" alt="Tidy Toys: sort the toy boxes">
+    </div>
+
+    <p class="note">Jumping, sorting, memory and merging games in one app. Four games are free to play. One optional, one-time purchase unlocks the other ten, behind a parent gate. Nothing is collected from your child.</p>
+
+    <footer><a href="privacy.html">Privacy</a> · <a href="support.html">Support</a></footer>
+  </main>
+  <script>
+    // Pass ad campaign tags on to the stores so installs show up as a campaign source.
+    var q = new URLSearchParams(location.search);
+    var camp = q.get("utm_campaign");
+    if (camp) {
+      var src = q.get("utm_source") || "web";
+      document.getElementById("android").href +=
+        "&referrer=" + encodeURIComponent("utm_source=" + src + "&utm_medium=" + (q.get("utm_medium") || "cpc") + "&utm_campaign=" + camp);
+      document.getElementById("ios").href += "?ct=" + encodeURIComponent(src + "-" + camp);
+    }
+  </script>
+</body>
+</html>
