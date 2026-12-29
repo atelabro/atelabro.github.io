@@ -51,7 +51,7 @@
     .town > * { width: min(100% - 40px, 1120px); margin-inline: auto; }
     .town > p { margin-top: 10px; max-width: none; color: #d3dfdf; }
     .shots { margin-top: 30px; display: grid; gap: 28px 20px; }
-    .shots img { border-radius: 6px; }
+    .shots img, .shots video { border-radius: 6px; aspect-ratio: 16 / 9; object-fit: cover; }
     figcaption { margin-top: 10px; color: #d3dfdf; font-size: 0.98rem; }
 
     footer { width: min(100% - 40px, 1120px); margin: 0 auto; padding: 44px 0 56px; display: flex; flex-wrap: wrap; gap: 10px 28px; color: var(--mist); font-size: 0.95rem; }
@@ -80,6 +80,14 @@
 
   <main>
     <section class="film">
+      <video controls playsinline preload="none" src="media/beast.mp4" poster="media/beast.jpg" width="1280" height="720" aria-label="A great horned and winged beast lands among thatched houses, and a warrior in a bearskin fights it with a sword"></video>
+      <div>
+        <h2>Bjarki and the Yule Beast</h2>
+        <p>The Beast comes down on the houses in the dark of the year. Give Bjarki a hall, and he will stand in its way.</p>
+      </div>
+    </section>
+
+    <section class="film">
       <video controls playsinline preload="none" src="media/great-hall.mp4" poster="media/great-hall.jpg" width="1120" height="630" aria-label="Raiders in red break into the yard of the Great Hall and fight the karls in blue"></video>
       <div>
         <h2>Hold the Great Hall</h2>
@@ -96,6 +104,22 @@
     </section>
 
     <section class="film side left">
+      <video controls playsinline preload="none" src="media/thor.mp4" poster="media/thor.jpg" width="1280" height="720" aria-label="Three longships land, lightning strikes the raiders, and the karls meet the rest in front of the houses"></video>
+      <div>
+        <h2>Call on Thor</h2>
+        <p>His lightning thins them out on the beach. Your karls have to stop the rest.</p>
+      </div>
+    </section>
+
+    <section class="film side">
+      <video controls playsinline preload="none" src="media/loki.mp4" poster="media/loki.jpg" width="1280" height="720" aria-label="Loki walks through the town with a flame in his hand until Thor chases him out and beats him"></video>
+      <div>
+        <h2>Loki is in town</h2>
+        <p>He plays his tricks between the houses until Thor comes after him.</p>
+      </div>
+    </section>
+
+    <section class="film side left">
       <video controls playsinline preload="none" src="media/crew.mp4" poster="media/crew.jpg" width="1200" height="674" aria-label="Karls run to the shore, climb into a longship and take the oars"></video>
       <div>
         <h2>Send out your own longship</h2>
@@ -108,16 +132,16 @@
       <p>Farms and workshops fill the stores, carters move the goods, and traders come in by ship.</p>
       <div class="shots">
         <figure>
-          <img src="media/town.jpg" alt="Watchtowers, storage yards, thatched halls and a trading ship at the pier" width="1280" height="800" loading="lazy">
-          <figcaption>Watchtowers over the stores, and a trader at the pier</figcaption>
+          <video controls playsinline preload="none" src="media/village.mp4" poster="media/village.jpg" width="1280" height="720" aria-label="A trading ship at the pier, carts between the workshops, and the Great Hall above the town"></video>
+          <figcaption>The pier, the workshops and the Great Hall</figcaption>
         </figure>
         <figure>
           <img src="media/farm.jpg" alt="Cabbage fields, a granary with vegetables in its bays, and townsfolk listening to a storyteller" width="1440" height="900" loading="lazy">
           <figcaption>Cabbages from the field go into the stores</figcaption>
         </figure>
         <figure>
-          <img src="media/winter.jpg" alt="Snow on the roofs, fields and trees of the same town" width="1440" height="900" loading="lazy">
-          <figcaption>The same town under snow</figcaption>
+          <video controls playsinline preload="none" src="media/snow.mp4" poster="media/snow.jpg" width="1280" height="720" aria-label="Snow falls on the town until the roofs and the ground are white"></video>
+          <figcaption>Snow settles on the same town</figcaption>
         </figure>
       </div>
     </section>
