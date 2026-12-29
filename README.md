@@ -4,7 +4,7 @@ GitHub Pages user site for AL4Bro. Hosts app-ads.txt, privacy policy, and suppor
 
 ## Live URLs
 
-- https://atelabro.github.io/ (AL4Bro developer profile: Miso the Cat, DuckOff, Cageri, Of Gods & Cities (live on the App Store and Google Play; Steam in development) and Dig Off in development, and cenaimbox.mk)
+- https://atelabro.github.io/ (AL4Bro developer profile: Miso the Cat, DuckOff, Cageri, Of Gods & Cities (live on the App Store and Google Play; Steam in development) Of Gods & Fjords coming soon, Dig Off in development, and cenaimbox.mk)
 - https://atelabro.github.io/support.html (currently DuckOff support)
 - https://atelabro.github.io/app-ads.txt (must stay at the root for AdMob)
 - https://atelabro.github.io/duckoff/privacy.html
@@ -12,6 +12,7 @@ GitHub Pages user site for AL4Bro. Hosts app-ads.txt, privacy policy, and suppor
 - https://atelabro.github.io/cageri/
 - https://atelabro.github.io/miso/privacy.html
 - https://atelabro.github.io/miso-link/ (Miso the Cat store redirect: Android goes to Google Play, iOS to the App Store)
+- https://atelabro.github.io/of-gods-and-fjords/ (Of Gods & Fjords, coming soon: videos and pictures from the game)
 - https://atelabro.github.io/duckoff-link/ (DuckOff store redirect)
 - https://atelabro.github.io/ogc-link/ (Of Gods & Cities store redirect: iOS goes to the App Store, Android to Google Play)
 

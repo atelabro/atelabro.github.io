@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>AL4Bro - Apps and Games</title>
-  <meta name="description" content="Apps, games and web projects by AL4Bro: Miso the Cat, DuckOff, Cageri, Of Gods &amp; Cities, Dig Off and cenaimbox.mk.">
+  <meta name="description" content="Apps, games and web projects by AL4Bro: Miso the Cat, DuckOff, Cageri, Of Gods &amp; Cities, Of Gods &amp; Fjords, Dig Off and cenaimbox.mk.">
   <meta name="theme-color" content="#fbf7ef">
   <link rel="canonical" href="https://atelabro.github.io/">
   <meta property="og:title" content="AL4Bro - Apps and Games">
@@ -259,6 +259,7 @@
       text-underline-offset: 3px;
     }
     .minor a:hover { color: var(--text); }
+    a.banner { display: block; }
     .cageri .banner { background: #fefaee; }
     .cageri .banner img { object-fit: contain; }
 
@@ -267,6 +268,7 @@
     .cageri { --accent: #203e32; --on-accent: #e4f5b9; --tint: #f8f5eb; }
     .ogc { --accent: #9c3a1e; --on-accent: #fff4dc; --tint: #f6ead2; }
     .cenaimbox { --accent: #c43c0a; --on-accent: #ffffff; --tint: #f3f5f7; }
+    .ogf { --accent: #23566b; --on-accent: #ffffff; --tint: #dfebee; }
     .digoff { --accent: #b9551c; --on-accent: #ffffff; --tint: #f7e6d6; }
     @media (prefers-color-scheme: dark) {
       .miso { --accent: #f08a44; --on-accent: #1a1006; --tint: #3a2616; }
@@ -274,6 +276,7 @@
       .cageri { --accent: #bfe38a; --on-accent: #16281f; --tint: #22302a; }
       .ogc { --accent: #e8a066; --on-accent: #2a1408; --tint: #3a2a1c; }
       .cenaimbox { --accent: #f0703c; --on-accent: #1a0b04; --tint: #1f2328; }
+      .ogf { --accent: #8cc3d6; --on-accent: #0d2029; --tint: #1b2d35; }
       .digoff { --accent: #f2a05c; --on-accent: #2a1305; --tint: #2e2118; }
       .badge { background: rgba(28, 28, 31, 0.9); }
     }
@@ -534,7 +537,22 @@
       </div>
     </article>
 
-    <article class="app digoff">
+    <article class="app ogf">
+      <a class="banner" href="of-gods-and-fjords/" aria-label="Of Gods &amp; Fjords: videos and pictures">
+        <video class="autoplay" src="of-gods-and-fjords/media/longship.mp4" poster="of-gods-and-fjords/media/longship.jpg" width="1200" height="700" muted loop playsinline preload="none" aria-hidden="true"></video>
+        <span class="badge">Coming soon</span>
+      </a>
+      <div class="body">
+        <img class="icon" src="assets/ogf.png" alt="" width="104" height="104">
+        <h2>Of Gods &amp; Fjords</h2>
+        <p class="pitch">A Viking city builder. Raise a town on a cold fjord, send out your longships, and hold the Great Hall when the raiders land.</p>
+        <div class="actions">
+          <a class="store" href="of-gods-and-fjords/"><small>See the game</small><strong>Watch the videos</strong></a>
+        </div>
+      </div>
+    </article>
+
+    <article class="app digoff flip">
       <button class="banner" type="button" data-video="assets/digoff-gameplay.mp4" aria-label="Play the Dig Off gameplay video full screen">
         <video class="autoplay" src="assets/digoff-loop.mp4" poster="assets/digoff-poster.jpg" width="360" height="780" muted loop playsinline preload="none" aria-hidden="true"></video>
         <span class="badge">In development</span>

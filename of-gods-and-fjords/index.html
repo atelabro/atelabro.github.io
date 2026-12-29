@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Of Gods &amp; Fjords: A Viking City Builder</title>
+  <meta name="description" content="Of Gods &amp; Fjords is a Viking city builder, coming soon. Watch videos from the game.">
+  <meta name="theme-color" content="#14282f">
+  <link rel="canonical" href="https://atelabro.github.io/of-gods-and-fjords/">
+  <meta property="og:title" content="Of Gods &amp; Fjords">
+  <meta property="og:description" content="A Viking city builder, coming soon. Watch videos from the game.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://atelabro.github.io/of-gods-and-fjords/">
+  <meta property="og:image" content="https://atelabro.github.io/of-gods-and-fjords/media/longship.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/ogf.png">
+  <style>
+    :root {
+      color-scheme: dark;
+      --water: #14282f;
+      --deep: #0d1c23;
+      --shore: #21434c;
+      --sail: #fdebcf;
+      --mist: #b4c6c9;
+      --cloak: #7fb0e6;
+      --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--water); color: var(--sail); font: 1.06rem/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    a { color: var(--cloak); text-underline-offset: 4px; }
+    a:focus-visible, video:focus-visible { outline: 3px solid var(--cloak); outline-offset: 4px; }
+    h1, h2, p, figure { margin: 0; }
+    img, video { display: block; width: 100%; height: auto; }
+    h2 { font: 700 clamp(1.7rem, 4vw, 2.5rem)/1.12 var(--serif); text-wrap: balance; }
+    main p { color: var(--mist); max-width: 46ch; }
+
+    /* The launch film fills the first screen and sinks into the page's own water */
+    .hero { position: relative; }
+    .hero video { height: min(86vh, 58vw); min-height: 340px; object-fit: cover; object-position: 60% 50%; }
+    .hero::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, rgba(20, 40, 47, 0) 45%, var(--water) 96%); bottom: -2px; }
+    .title { position: relative; z-index: 1; width: min(100% - 40px, 1120px); margin: -110px auto 0; }
+    .title h1 { width: min(100%, 560px); }
+    .title .what { margin-top: 20px; font: 1.35rem/1.4 var(--serif); color: var(--sail); max-width: 34ch; }
+    .soon { display: inline-block; margin-top: 20px; padding: 9px 20px; background: var(--sail); color: var(--deep); font-weight: 700; border-radius: 4px; }
+
+    .film { width: min(100% - 40px, 1120px); margin: clamp(64px, 9vw, 112px) auto 0; display: grid; gap: 22px; }
+    .film video { border-radius: 6px; background: var(--deep); }
+    .film div { display: grid; gap: 10px; }
+
+    .town { margin-top: clamp(72px, 10vw, 128px); padding: clamp(56px, 8vw, 96px) 0; background: var(--shore); }
+    .town > * { width: min(100% - 40px, 1120px); margin-inline: auto; }
+    .town > p { margin-top: 10px; max-width: none; color: #d3dfdf; }
+    .shots { margin-top: 30px; display: grid; gap: 28px 20px; }
+    .shots img { border-radius: 6px; }
+    figcaption { margin-top: 10px; color: #d3dfdf; font-size: 0.98rem; }
+
+    footer { width: min(100% - 40px, 1120px); margin: 0 auto; padding: 44px 0 56px; display: flex; flex-wrap: wrap; gap: 10px 28px; color: var(--mist); font-size: 0.95rem; }
+
+    @media (min-width: 820px) {
+      .title { margin-top: -190px; }
+      .film.side { grid-template-columns: 1.7fr 1fr; gap: 40px; align-items: center; }
+      .film.side.left div { order: -1; }
+      .film.side.left { grid-template-columns: 1fr 1.7fr; }
+      .shots { grid-template-columns: 1fr 1fr; }
+      .shots figure:first-child { grid-column: 1 / -1; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="hero">
+      <video id="launch" src="media/longship.mp4" poster="media/longship.jpg" width="1200" height="700" muted loop playsinline preload="none" aria-label="A longship crew climbs aboard, drops the striped sail and leaves the boathouse"></video>
+    </div>
+    <div class="title">
+      <h1><img src="media/logo.webp" alt="Of Gods &amp; Fjords" width="1200" height="343"></h1>
+      <p class="what">Build a Viking town on a cold fjord, and defend it when the longships come.</p>
+      <p class="soon">Coming soon</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="film">
+      <video controls playsinline preload="none" src="media/great-hall.mp4" poster="media/great-hall.jpg" width="1120" height="630" aria-label="Raiders in red break into the yard of the Great Hall and fight the karls in blue"></video>
+      <div>
+        <h2>Hold the Great Hall</h2>
+        <p>Raiders storm the yard. Your karls, the town's own warriors, stand by their war banners where you placed them.</p>
+      </div>
+    </section>
+
+    <section class="film side">
+      <video controls playsinline preload="none" src="media/silver.mp4" poster="media/silver.jpg" width="1120" height="630" aria-label="Raiders run out of the Great Hall with sacks of silver"></video>
+      <div>
+        <h2>They came for the silver</h2>
+        <p>If nobody stops them, they walk in through the open door and run for their ships with your silver in sacks.</p>
+      </div>
+    </section>
+
+    <section class="film side left">
+      <video controls playsinline preload="none" src="media/crew.mp4" poster="media/crew.jpg" width="1200" height="674" aria-label="Karls run to the shore, climb into a longship and take the oars"></video>
+      <div>
+        <h2>Send out your own longship</h2>
+        <p>Your karls wade out, climb over the rail and take the oars. Then the sail drops and they are gone.</p>
+      </div>
+    </section>
+
+    <section class="town">
+      <h2>A town that works for its living</h2>
+      <p>Farms and workshops fill the stores, carters move the goods, and traders come in by ship.</p>
+      <div class="shots">
+        <figure>
+          <img src="media/town.jpg" alt="Watchtowers, storage yards, thatched halls and a trading ship at the pier" width="1280" height="800" loading="lazy">
+          <figcaption>Watchtowers over the stores, and a trader at the pier</figcaption>
+        </figure>
+        <figure>
+          <img src="media/farm.jpg" alt="Cabbage fields, a granary with vegetables in its bays, and townsfolk listening to a storyteller" width="1440" height="900" loading="lazy">
+          <figcaption>Cabbages from the field go into the stores</figcaption>
+        </figure>
+        <figure>
+          <img src="media/winter.jpg" alt="Snow on the roofs, fields and trees of the same town" width="1440" height="900" loading="lazy">
+          <figcaption>The same town under snow</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>All videos and pictures are from the game, which is still in development.</span>
+    <a href="../of-gods-and-cities/">Of Gods &amp; Cities</a>
+    <a href="../">AL4Bro</a>
+  </footer>
+
+  <script>
+    // The launch film plays only while it is on screen, and not at all for people who prefer less motion.
+    (function () {
+      var film = document.getElementById('launch');
+      if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      new IntersectionObserver(function (entries) {
+        if (entries[0].isIntersecting) film.play().catch(function () {});
+        else film.pause();
+      }, { threshold: 0.2 }).observe(film);
+    })();
+  </script>
+</body>
+</html>
